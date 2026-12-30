@@ -13,7 +13,8 @@ export function Hero() {
     "Full-Stack Engineer",
     "System Designer",
     "Prospective Lawyer",
-    "Building FinTech"
+    "Building FinTech",
+    "Platform Engineer"
   ];
 
   const skills = [
