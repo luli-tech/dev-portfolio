@@ -47,7 +47,7 @@ export function ThemeToggle() {
   }
 
   return (
-    <div className="pointer-events-auto ml-auto">
+    <div className="pointer-events-auto ml-auto sm:ml-0">
       <Button
         type="button"
         variant="ghost"

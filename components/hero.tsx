@@ -11,13 +11,16 @@ export function Hero() {
     "Backend Developer",
     "Mobile Developer",
     "Full-Stack Engineer",
-    "System Designer"
+    "System Designer",
+    "Prospective Lawyer",
+    "Building FinTech"
   ];
 
   const skills = [
     "TypeScript", "JavaScript", "Rust", "Tauri", "Go", "Node.js", "NestJS", "Express",
     "React", "Next.js", "React Native", "Flutter", "TailwindCSS", "PostgreSQL", "MongoDB", "Redis",
-    "AWS", "Microservices", "GraphQL", "Socket.io", "BullMQ",
+    "AWS", "Docker", "Kubernetes", "Kong", "New Relic", "PostHog", "Customer.io",
+    "Microservices", "GraphQL", "Socket.io", "BullMQ", "AI/LLM",
     "Mobile", "Microservice Applications", "AI-Driven", "System-Level",
     "Claude", "Codex"
   ];
@@ -44,7 +47,6 @@ export function Hero() {
               Micheal
             </h1>
             <div className="flex items-center gap-2 text-muted-foreground text-xs font-mono h-6 sm:text-sm">
-              <span>I am a</span>
               <span className="max-w-full text-primary font-medium">
                 <Typewriter texts={titles} />
               </span>
@@ -52,7 +54,7 @@ export function Hero() {
           </div>
         </div>
 
-        {/* About Me — inline under typewriter */}
+        {/* About Me section */}
         <div id="about" className="flow-root scroll-mt-24 text-sm md:text-base leading-relaxed text-muted-foreground sm:block">
           <Image
             src={portrait}
@@ -65,15 +67,17 @@ export function Hero() {
           />
           <div className="space-y-4">
             <p>
-              I'm Olabode Micheal Ayomikun, a Full-Stack Software Engineer building web, mobile, and backend
-              applications. I create responsive web experiences with React and Next.js, and
-              <strong className="text-foreground"> cross-platform mobile apps with Flutter and React Native</strong>.
+              I'm Olabode Micheal Ayomikun, a Full-Stack Software Engineer who builds products end to end, from
+              polished web and mobile experiences to secure, scalable backend services. I turn complex product
+              ideas into clear interfaces and dependable systems that work together from the first interaction
+              to the last API call.
             </p>
             <p>
-              My work spans <strong className="text-foreground">microservices</strong>, real-time systems, and
-              <strong className="text-foreground"> AI applications</strong>. Using Node.js, Go, and Rust, I build
-              secure APIs, connect distributed services, and integrate AI agents and automated workflows into
-              products. I focus on software that is reliable, maintainable, and built to scale.
+              My experience spans <strong className="text-foreground">real-time collaboration, telehealth,
+              e-commerce, CI/CD, digital safety, payments, FinTech, and AI-driven products</strong>. I work with
+              TypeScript, Node.js, Go, Rust, Python, FastAPI, React, Next.js, Flutter, React Native, GraphQL,
+              WebSockets, PostgreSQL, MongoDB, and Redis. I care about thoughtful user experiences, strong system
+              boundaries, and software that remains reliable as the product grows.
             </p>
           </div>
         </div>

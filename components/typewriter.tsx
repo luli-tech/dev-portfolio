@@ -57,7 +57,6 @@ export function Typewriter({
   return (
     <span className="inline-block">
       {currentText}
-      <span className="animate-pulse">_</span>
     </span>
   );
 }

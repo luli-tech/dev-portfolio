@@ -59,7 +59,7 @@ export function PageControls() {
       ref={controlsRef}
       aria-hidden={!isVisible}
       data-page-controls
-      className={`pointer-events-none fixed inset-x-0 top-0 z-50 flex items-start justify-between px-3 py-6 transition-[translate,opacity] duration-200 motion-reduce:transition-none sm:px-6 ${
+      className={`pointer-events-none fixed inset-x-0 top-0 z-50 flex items-start justify-between gap-0 px-3 py-6 transition-[translate,opacity] duration-200 motion-reduce:transition-none sm:justify-center sm:gap-[clamp(16rem,40vw,48rem)] sm:px-6 ${
         isVisible ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"
       }`}
     >

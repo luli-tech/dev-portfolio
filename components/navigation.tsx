@@ -1,6 +1,7 @@
 "use client";
 
 import { Menu } from "lucide-react";
+import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -10,13 +11,14 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 const sections = [
-  { id: "home", label: "About Me" },
-  { id: "technologies", label: "Core Technologies" },
-  { id: "experience", label: "Career" },
-  { id: "projects", label: "Selected Work" },
-  { id: "education", label: "Education" },
-  { id: "connect", label: "Connect" },
-  { id: "contact", label: "Contact" },
+  { href: "#home", label: "About Me" },
+  { href: "#technologies", label: "Core Technologies" },
+  { href: "#experience", label: "Career" },
+  { href: "#projects", label: "Selected Work" },
+  { href: "#education", label: "Education" },
+  { href: "#connect", label: "Connect" },
+  { href: "#contact", label: "Contact" },
+  { href: "/blog", label: "Blog" },
 ];
 
 type NavigationProps = {
@@ -25,8 +27,10 @@ type NavigationProps = {
 };
 
 export function Navigation({ open, onOpenChange }: NavigationProps) {
+  const pathname = usePathname();
+
   return (
-    <nav aria-label="Mobile navigation" className="pointer-events-auto sm:hidden">
+    <nav aria-label="Site navigation" className="pointer-events-auto">
       <DropdownMenu modal={false} open={open} onOpenChange={onOpenChange}>
         <DropdownMenuTrigger asChild>
           <Button
@@ -43,15 +47,17 @@ export function Navigation({ open, onOpenChange }: NavigationProps) {
           align="start"
           sideOffset={8}
           collisionPadding={12}
-          className="w-56 rounded-xl p-2 sm:hidden"
+          className="w-56 rounded-xl p-2"
         >
           {sections.map((section) => (
             <DropdownMenuItem
-              key={section.id}
+              key={section.href}
               asChild
               className="min-h-11 cursor-pointer rounded-lg px-3"
             >
-              <a href={`#${section.id}`}>{section.label}</a>
+              <a href={section.href.startsWith("#") ? `${pathname === "/" ? "" : "/"}${section.href}` : section.href}>
+                {section.label}
+              </a>
             </DropdownMenuItem>
           ))}
         </DropdownMenuContent>
