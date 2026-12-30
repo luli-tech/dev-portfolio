@@ -23,8 +23,8 @@ const experiences = [
   {
     company: "Skystudio",
     role: "Freelance Software Engineer",
-    period: "Oct 2025 – Present",
-    current: true,
+    period: "Oct 2025 – Mar 2026",
+    current: false,
     highlights: [
       "Turned client business and technical requirements into scalable, production-ready software.",
       "Deployed, optimized, and maintained applications in live cloud environments, supporting uptime and system stability.",
